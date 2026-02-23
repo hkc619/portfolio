@@ -59,7 +59,7 @@ const educationItems: ExperienceItem[] = [
       "Software Engineering (CSC 510)",
       "Automated Learning & Data Mining (CSC 522)",
       "Computer Networks (CSC 570)",
-      "Neural Networks (CSC 534)",
+      "Neural Networks and Deep Learning (CSC 525)",
       "Architecture Of Parallel Computers (CSC 506)",
     ],
     // links: [{ label: "Coursework", href: "/coursework" }],
