@@ -55,7 +55,7 @@ export default function Footer() {
             </a>
 
             <a
-              href="mailto:YOUR_EMAIL_HERE"
+              href="mailto:kylechchiu@gmail.com"
               className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition hover:text-slate-900
                          dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200 dark:hover:text-slate-100"
             >
