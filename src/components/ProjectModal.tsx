@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, AnimatePresence } from "framer-motion";
+import PROJECTS from "../data/project";
 
 export type Project = {
   id: string;
@@ -41,7 +42,7 @@ export default function ProjectModal({
     <AnimatePresence>
       {isOpen && project && (
         <motion.div
-          className="fixed inset-0 z-[999] flex items-center justify-center"
+          className="fixed inset-0 z-999 flex items-center justify-center"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
