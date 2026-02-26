@@ -1,8 +1,8 @@
 "use client";
 
 import { motion, AnimatePresence } from "framer-motion";
-import PROJECTS from "../data/project";
-
+import { Project } from "../data/project";
+/*
 export type Project = {
   id: string;
   title: string;
@@ -17,6 +17,7 @@ export type Project = {
     links?: { label: string; href: string }[];
   };
 };
+*/
 
 function formatRange(start: string, end: string) {
   const fmt = (s: string) => {

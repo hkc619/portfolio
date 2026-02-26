@@ -1,3 +1,5 @@
+"use client";
+
 export interface ExperienceItem {
   id: string;
   start: string; // e.g. "2023-07"
