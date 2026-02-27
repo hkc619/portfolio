@@ -1,21 +1,7 @@
 "use client";
 
 import { motion, AnimatePresence } from "framer-motion";
-
-export type Project = {
-  id: string;
-  title: string;
-  subtitle?: string;
-  description: string; // 短描述（卡片用）
-  details: {
-    start: string,
-    end: string,
-    overview: string;
-    tech: string[];
-    highlights: string[];
-    links?: { label: string; href: string }[];
-  };
-};
+import { Project } from "../data/project";
 
 function formatRange(start: string, end: string) {
   const fmt = (s: string) => {
@@ -41,7 +27,7 @@ export default function ProjectModal({
     <AnimatePresence>
       {isOpen && project && (
         <motion.div
-          className="fixed inset-0 z-[999] flex items-center justify-center"
+          className="fixed inset-0 z-999 flex items-center justify-center"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -144,7 +130,7 @@ export default function ProjectModal({
             </div>
 
             <div className="px-6 pb-6 text-xs text-gray-500 dark:text-gray-400">
-              Tip: 點背景或按 ✕ 關閉
+              Tip: Click background or ✕ to close.
             </div>
           </motion.div>
         </motion.div>

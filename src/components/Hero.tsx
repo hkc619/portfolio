@@ -26,7 +26,7 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-5xl md:text-6xl font-bold text-primary mb-4 dark:text-primary-light"
         >
-          Hi, I’m Kyle 👋
+          Hi, I’m Kyle C.👋
         </motion.h1>
 
         <motion.p
@@ -35,7 +35,7 @@ export default function Hero() {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="max-w-xl text-lg text-gray-700 dark:text-gray-200"
         >
-          Software Engineer. Currently pursuing my MCS at NC State University.
+          AI-Native Software Developer. Currently pursuing my Master of Computer Science at NC State University.
         </motion.p>
       </div>
     </div>
