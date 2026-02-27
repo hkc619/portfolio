@@ -25,7 +25,7 @@ export const PROJECTLISTS: Project[] = [
   details: {
     overview:
       "Designed and built an AI chatbot capable of handling user queries 24/7 with consistent and context-aware responses. Focused on reliability, response quality, and smooth user interaction for real-world usage scenarios.",
-    tech: ["Python", "LLM API", "FastAPI", "REST API"],
+    tech: ["Node.js", "LLM API", "Microsorf Azure", "REST API", "Docker"],
     highlights: [
       "Integrated large language models to generate natural and context-aware responses",
       "Designed prompt and response handling logic to improve answer consistency",

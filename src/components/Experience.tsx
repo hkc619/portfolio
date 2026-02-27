@@ -1,24 +1,11 @@
 "use client";
 
 import * as React from "react";
+import Reveal from "./Reveal";
 import { motion } from "framer-motion";
 import { EDUCATION } from "../data/experience";
-import { EXPERIENCES } from "../data/experience";
+import { EXPERIENCES, ExperienceItem } from "../data/experience";
 
-type ExperienceItem = {
-  id: string;
-  start: string; // e.g. "2023-07"
-  end: string; // e.g. "2023-12" or "Present"
-  yearLabel: string; // e.g. "2023"
-  title: string; // role
-  org: string; // company/school
-  location?: string;
-  summary: string; // 1-liner
-  bullets: string[];
-  stack: string[];
-  coursework?: string[]; 
-  links?: { label: string; href: string }[];
-};
 
 function cn(...classes: Array<string | false | undefined | null>) {
   return classes.filter(Boolean).join(" ");
@@ -263,7 +250,11 @@ function TimelineSection({
 
 export default function Experience() {
   return (
+    
     <section className="mx-auto max-w-5xl px-6 py-16 bg-[radial-gradient(circle_at_center,rgba(139,92,246,0.22)_0%,transparent_60%)]">
+      <Reveal>
+      <div className="text-center"><h2 className="text-4xl font-bold text-primary">Education & Work Experience</h2></div>
+      </Reveal>
       <TimelineSection
         id="education"
         title="Education"

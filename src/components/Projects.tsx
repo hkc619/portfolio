@@ -60,7 +60,7 @@ export default function Projects() {
           </motion.button>
         ))}
       </div>
-      <h2 className="text-3xl font-bold text-primary m-10">Course Projects</h2>
+      <h3 className="text-3xl font-bold text-primary m-10">Course Projects</h3>
       <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto px-6">
         {C_PROJECTLISTS.map((p) => (
           <motion.button
